@@ -34,7 +34,7 @@
         "astro": "7.4.14",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@mariomh8/font": ">=0.0.0 <1.0.0",
@@ -63,7 +63,7 @@
         "astro": "7.4.14",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@mariomh8/round": ">=0.0.0 <1.0.0",
@@ -92,7 +92,7 @@
         "astro": "7.4.14",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@mariomh8/focus": ">=0.0.0 <1.0.0",
@@ -125,7 +125,7 @@
         "radix-ui": "1.8.1",
         "react": "19.3.1",
         "react-dom": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@mariomh8/focus": ">=0.0.0 <1.0.0",
@@ -155,7 +155,7 @@
         "astro": "7.4.14",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "astro": "^7",
@@ -180,7 +180,7 @@
         "astro": "7.4.14",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@mariomh8/font": ">=0.0.0 <1.0.0",
@@ -205,7 +205,7 @@
         "@testing-library/react": "16.3.3",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "radix-ui": "^1",
@@ -226,7 +226,7 @@
         "@testing-library/react": "16.3.3",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "radix-ui": "^1",
@@ -249,7 +249,7 @@
         "astro": "7.4.14",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@mariomh8/font": ">=0.0.0 <1.0.0",
@@ -278,7 +278,7 @@
         "astro": "7.4.14",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@mariomh8/focus": ">=0.0.0 <1.0.0",
@@ -309,7 +309,7 @@
         "astro": "7.4.14",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@mariomh8/font": ">=0.0.0 <1.0.0",
@@ -338,7 +338,7 @@
         "astro": "7.4.14",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@mariomh8/focus": ">=0.0.0 <1.0.0",
@@ -369,7 +369,7 @@
         "astro": "7.4.14",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@mariomh8/font": ">=0.0.0 <1.0.0",
@@ -401,7 +401,7 @@
         "lucide-react": "1.73.0",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@lucide/astro": "^1",
@@ -438,7 +438,7 @@
         "astro": "7.4.14",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@mariomh8/font": ">=0.0.0 <1.0.0",
@@ -463,7 +463,7 @@
         "@testing-library/react": "16.3.3",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "radix-ui": "^1",
@@ -488,7 +488,7 @@
         "astro": "7.4.14",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@mariomh8/focus": ">=0.0.0 <1.0.0",
@@ -517,7 +517,7 @@
         "@testing-library/react": "16.3.3",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "radix-ui": "^1",
@@ -540,7 +540,7 @@
         "astro": "7.4.14",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@mariomh8/font": ">=0.0.0 <1.0.0",
@@ -569,7 +569,7 @@
         "astro": "7.4.14",
         "radix-ui": "1.8.1",
         "react": "19.3.1",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "@mariomh8/focus": ">=0.0.0 <1.0.0",
@@ -596,7 +596,7 @@
         "tailwind-merge": "3.7.0",
       },
       "devDependencies": {
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
     },
     "packages/fonts/archia": {
@@ -611,7 +611,7 @@
       },
       "devDependencies": {
         "tailwindcss": "4.3.5",
-        "tsdown": "0.23.7",
+        "tsdown": "0.23.8",
       },
       "peerDependencies": {
         "tailwindcss": ">=4.1.16",
@@ -2725,7 +2725,7 @@
 
     "tsconfig-paths": ["tsconfig-paths@4.2.0", "", { "dependencies": { "json5": "^2.2.2", "minimist": "^1.2.6", "strip-bom": "^3.0.0" } }, "sha512-NoZ4roiN7LnbKn9QqE1amc9DJfzvZXxF4xDavcOWt1BPkdx+m+0gJuPM+S0vCe7zTJMYUP0R8pO2XMr+Y8oLIg=="],
 
-    "tsdown": ["tsdown@0.23.7", "", { "dependencies": { "cac": "^7.1.0", "defu": "^6.1.7", "empathic": "^2.1.0", "hookable": "^6.1.2", "import-without-cache": "^0.4.1", "obug": "^3.0.0", "picomatch": "^4.0.7", "rolldown": "~1.3.0", "rolldown-plugin-dts": "^0.30.0", "tinyexec": "^1.3.1", "tinyglobby": "^0.2.17", "tinyps": "^0.5.1", "unconfig-core": "^7.5.0", "verkit": "^0.5.0" }, "peerDependencies": { "@arethetypeswrong/core": "^0.18.1", "@tsdown/css": "0.23.7", "@tsdown/exe": "0.23.7", "@vitejs/devtools": "*", "publint": "^0.3.8", "tsx": "*", "typescript": "^5.0.0 || ^6.0.0 || ^7.0.0", "unplugin-unused": ">=0.5.0", "unrun": "*" }, "optionalPeers": ["@arethetypeswrong/core", "@tsdown/css", "@tsdown/exe", "@vitejs/devtools", "publint", "tsx", "typescript", "unplugin-unused", "unrun"], "bin": { "tsdown": "./dist/run.mjs" } }, "sha512-w9nmWyEimfqQ7/HpVeKTldAeBvWGXiaWyNP7xaxSrr0GhKxsngEyTWqk1nOruRqvqRSkdpMMkpV2BcoWfLB4Uw=="],
+    "tsdown": ["tsdown@0.23.8", "", { "dependencies": { "cac": "^7.1.1", "defu": "^6.1.7", "empathic": "^2.1.0", "hookable": "^6.1.2", "import-without-cache": "^0.4.1", "obug": "^3.0.0", "picomatch": "^4.0.7", "rolldown": "~1.3.4", "rolldown-plugin-dts": "^0.30.3", "tinyexec": "^1.4.0", "tinyglobby": "^0.2.17", "tinyps": "^0.5.2", "unconfig-core": "^7.5.0", "verkit": "^0.5.0" }, "peerDependencies": { "@arethetypeswrong/core": "^0.18.1", "@tsdown/css": "0.23.8", "@tsdown/exe": "0.23.8", "@vitejs/devtools": "*", "publint": "^0.3.8", "tsx": "*", "typescript": "^5.0.0 || ^6.0.0 || ^7.0.0", "unplugin-unused": ">=0.5.0", "unrun": "*" }, "optionalPeers": ["@arethetypeswrong/core", "@tsdown/css", "@tsdown/exe", "@vitejs/devtools", "publint", "tsx", "typescript", "unplugin-unused", "unrun"], "bin": { "tsdown": "./dist/run.mjs" } }, "sha512-f8KCYyJhd1fV2tPVGbPCbWGOLtnOiAntgfQoK1e7nWnuY4MpudJB4JTPzQ4mA7ANcDs/vTCQfQXJWieZ5MVxeQ=="],
 
     "tslib": ["tslib@2.9.1", "", {}, "sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA=="],
 
