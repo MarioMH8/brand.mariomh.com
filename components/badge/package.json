@@ -95,7 +95,7 @@
 		"@mariomh8/round": "0.2.1",
 		"@testing-library/react": "16.3.3",
 		"astro": "7.4.14",
-		"radix-ui": "1.8.1",
+		"radix-ui": "1.8.2",
 		"react": "19.3.1",
 		"tsdown": "0.23.8"
 	}
